@@ -1,0 +1,249 @@
+{
+  "version": "2.4.47",
+  "sourceSha": "c0e4853d1ce193c043ad71fe6c7caf1f81645fdc",
+  "scope": "同一份冻结固件源码的原生软件绘制；不是实机照片或光学验证。所有小说、封面、进度和日期来自原创合成演示内容。",
+  "frames": [
+    {
+      "id": "geek-home",
+      "theme": "geek",
+      "title": "极客点阵 · 主页",
+      "file": "assets/firmware-2447/geek-home.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "980fabac6749c560e5da61be9d5633c5ec83b33b3923316bc969324b4785d783",
+      "originalFrameSha256": "985b6f35a40fc075e066abf990422f346dd840834e486531cc419848d3d01782",
+      "captureSequence": 11
+    },
+    {
+      "id": "geek-library",
+      "theme": "geek",
+      "title": "极客点阵 · 书库",
+      "file": "assets/firmware-2447/geek-library.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "548b6fa171c9ee67bde049f7d6049c9581ff81adcdd1742672fe86299542c75b",
+      "originalFrameSha256": "fbf4359f2562f01c9ebd23c43f8025b7f55137d20619662429705015aa07554c",
+      "captureSequence": 21
+    },
+    {
+      "id": "geek-chapter",
+      "theme": "geek",
+      "title": "极客点阵 · 章首页",
+      "file": "assets/firmware-2447/geek-chapter.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "24b5e2d32f913a519adeae42045a68bc047a2844490e0e83aeb59aa964745cba",
+      "originalFrameSha256": "12233f7934873060222bba6c5c1c3fb716eb47e3a63114bc4e223133ec8e736d",
+      "captureSequence": 22
+    },
+    {
+      "id": "geek-reader",
+      "theme": "geek",
+      "title": "极客点阵 · 正文阅读",
+      "file": "assets/firmware-2447/geek-reader.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "ae0e7f6fedbc7e510c5d62188c8d1d44e67dae54882a893c63afdb8ec9f89ef4",
+      "originalFrameSha256": "931cb8353925edeb257db361c29238ae325af1e2876f06ed3177f2f1407a1ad4",
+      "captureSequence": 23
+    },
+    {
+      "id": "geek-font",
+      "theme": "geek",
+      "title": "极客点阵 · 阅读字体",
+      "file": "assets/firmware-2447/geek-font.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "24f62a5e9ff88678e63d6278c810cd8a5259f538289cb53449055a2a175b7ba4",
+      "originalFrameSha256": "1190db4f1caf9a8159a684ab75de1f207be3aff0fa356c34db7dd2e824c0519a",
+      "captureSequence": 24
+    },
+    {
+      "id": "geek-settings",
+      "theme": "geek",
+      "title": "极客点阵 · 阅读排版",
+      "file": "assets/firmware-2447/geek-settings.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "43a5be5556e16ad16fea6ba74f5d9f312bf89670e93e84e4bab4509d1688152e",
+      "originalFrameSha256": "ebc4f51fc0db576aac302cc00f01e1587362d189bb217e03a2f55f523f67aaa6",
+      "captureSequence": 26
+    },
+    {
+      "id": "geek-reading-settings",
+      "theme": "geek",
+      "title": "极客点阵 · 阅读设置",
+      "file": "assets/firmware-2447/geek-reading-settings.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "adccd4e2f705f28959a7d78dff392859ce2f413d9670376a555624ae74734f63",
+      "originalFrameSha256": "1a65c211066394dd78d7de0b745c6a78eba4c0c68592109383aafd98fb8270d4",
+      "captureSequence": 10
+    },
+    {
+      "id": "geek-appearance",
+      "theme": "geek",
+      "title": "极客点阵 · 外观设置",
+      "file": "assets/firmware-2447/geek-appearance.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "1e038cfb9be85fe20559816fcb4a7ea96f9c2e7494df3d580aa62093035a7dc2",
+      "originalFrameSha256": "261685c09dd25bc302086f813389501e9a96a4e15ea5316d368bc46d7e175225",
+      "captureSequence": 11
+    },
+    {
+      "id": "geek-device",
+      "theme": "geek",
+      "title": "极客点阵 · 设备设置",
+      "file": "assets/firmware-2447/geek-device.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "e3154c4cf122ca8725632f968d31177f105f2d9cead373ca60fb330801783ac0",
+      "originalFrameSha256": "99d5698404414c2860e6388084274c4508cb02865869619ccd88e9aa83de3009",
+      "captureSequence": 12
+    },
+    {
+      "id": "geek-refresh",
+      "theme": "geek",
+      "title": "极客点阵 · 刷新设置",
+      "file": "assets/firmware-2447/geek-refresh.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "a7bcfa5307a507ca459c89ed98a6d1a438bed51c151112cb6ac6c93f3d6f955b",
+      "originalFrameSha256": "77ca41ef98ec95e761cd9adfa782580eb8dbe6b21a02b4be82007da127b32f2e",
+      "captureSequence": 13
+    },
+    {
+      "id": "geek-apps",
+      "theme": "geek",
+      "title": "极客点阵 · 应用中心",
+      "file": "assets/firmware-2447/geek-apps.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "9cd3545567777d9eb74de2896535fda727b8b11cf653ff420a115cb397a5fbd8",
+      "originalFrameSha256": "fe6cb684e9830aa802a899107d6c332c67578920ca4ee819107122835a4e33b5",
+      "captureSequence": 17
+    },
+    {
+      "id": "jinshi-home",
+      "theme": "jinshi",
+      "title": "金石活字 · 主页",
+      "file": "assets/firmware-2447/jinshi-home.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "8e82e8bd789b6ebc97e28dc6dafc289857d9893e86c7b4fbc9517fe793e9b51f",
+      "originalFrameSha256": "e09968bfbad7fbb04306643a47c453a6032b679452693ee451ca3548ac561b35",
+      "captureSequence": 14
+    },
+    {
+      "id": "jinshi-library",
+      "theme": "jinshi",
+      "title": "金石活字 · 书库",
+      "file": "assets/firmware-2447/jinshi-library.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "96f9ccbb77a8b2f293ec3124d1bd98abdaf6d751246419f1f573be87c13f6bed",
+      "originalFrameSha256": "91635cd71c70e8a08e22cbf83c48bcc086ee2ca67e99b067a2cbb14364968eae",
+      "captureSequence": 24
+    },
+    {
+      "id": "jinshi-chapter",
+      "theme": "jinshi",
+      "title": "金石活字 · 章首页",
+      "file": "assets/firmware-2447/jinshi-chapter.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "b7b5601e3183fce89a0c2847085da406ad606aacc07e844c0335368097342042",
+      "originalFrameSha256": "520f2b1f06ab9e339229e35e06d4b7bc03c43253ec1ad35c525f4f8ef5077cbd",
+      "captureSequence": 25
+    },
+    {
+      "id": "jinshi-reader",
+      "theme": "jinshi",
+      "title": "金石活字 · 正文阅读",
+      "file": "assets/firmware-2447/jinshi-reader.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "29f4666af1e48dbda36d7fc5384dd125624e2f85878db4ef8e856297f87eccb2",
+      "originalFrameSha256": "66bffb1d1e59513a77b59dcd5e4834feb4af6581b55df92da2b4af20a68a04b1",
+      "captureSequence": 26
+    },
+    {
+      "id": "jinshi-font",
+      "theme": "jinshi",
+      "title": "金石活字 · 阅读字体",
+      "file": "assets/firmware-2447/jinshi-font.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "94ab53003092f8a3c601bd4e938061ca27a4e706877b7923f1627623a695157b",
+      "originalFrameSha256": "ed28d3837ed973e9775b8895165d2af107282f40cfedb7055351dfe7db2914cc",
+      "captureSequence": 27
+    },
+    {
+      "id": "jinshi-settings",
+      "theme": "jinshi",
+      "title": "金石活字 · 阅读排版",
+      "file": "assets/firmware-2447/jinshi-settings.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "629cd1efc7e538d0daa02e5de8db13636ce1e76625a6845968e7dde81e3d172b",
+      "originalFrameSha256": "bc800535db911fb7776565518db333ca3f4c40f9dd868926b755e2edaff12dea",
+      "captureSequence": 29
+    },
+    {
+      "id": "jinshi-reading-settings",
+      "theme": "jinshi",
+      "title": "金石活字 · 阅读设置",
+      "file": "assets/firmware-2447/jinshi-reading-settings.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "c61f1c6eb437bd5b1a57d48519aa583bcad9ea6df07e113be27bb27b8b9b007d",
+      "originalFrameSha256": "09764a29d7886785ae91c30b72f6f72f8710f5925639f320b289488586f61160",
+      "captureSequence": 13
+    },
+    {
+      "id": "jinshi-appearance",
+      "theme": "jinshi",
+      "title": "金石活字 · 外观设置",
+      "file": "assets/firmware-2447/jinshi-appearance.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "4dbc7a9613653acc7374fbefe05227cad96a99a6dabc8498f74a32d1aa1e7116",
+      "originalFrameSha256": "34d2e99e696bfb958eabd530b466e3b234acf0e64588752e873126d59f99b5a9",
+      "captureSequence": 14
+    },
+    {
+      "id": "jinshi-device",
+      "theme": "jinshi",
+      "title": "金石活字 · 设备设置",
+      "file": "assets/firmware-2447/jinshi-device.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "a5e575cac014cbc03efb40e4cb4d30b4d31272144c3b5040cd9159fb787b2b6d",
+      "originalFrameSha256": "05c3eb75e8c4b160baa41b5ec6c367ef84973a55e0a93ebb3985927493ecaea5",
+      "captureSequence": 15
+    },
+    {
+      "id": "jinshi-refresh",
+      "theme": "jinshi",
+      "title": "金石活字 · 刷新设置",
+      "file": "assets/firmware-2447/jinshi-refresh.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "cf2e3cc13724b76986431e29c9abd4115b7b71e5c9ebc6ba6b9e21b951c69428",
+      "originalFrameSha256": "4966229a29af4671642dd1b3f2fbbeb58beb38c254a2a106978f6860ac9e32be",
+      "captureSequence": 16
+    },
+    {
+      "id": "jinshi-apps",
+      "theme": "jinshi",
+      "title": "金石活字 · 应用中心",
+      "file": "assets/firmware-2447/jinshi-apps.png",
+      "width": 684,
+      "height": 1216,
+      "sha256": "d3fae9372aed994054a56a713ca028dc126bcdc4ce1cafd99da4df7bf9e33f0d",
+      "originalFrameSha256": "008fb383bc5104753fcdf6f4d6a339922b5a3b7beb104cd0e54509d435e4c845",
+      "captureSequence": 20
+    }
+  ]
+}
