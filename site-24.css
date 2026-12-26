@@ -7,3 +7,5 @@
 @media(max-width:540px){.timeline article{grid-template-columns:1fr;gap:5px}.sd-callout{grid-template-columns:1fr;padding:18px}.sd-callout h2{font-size:23px}}
 
 @media(min-width:841px){.hero h1{white-space:nowrap}}
+
+#main{scroll-margin-top:120px}
